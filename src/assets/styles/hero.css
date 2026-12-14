@@ -1,22 +1,32 @@
-/* ---------- page hero (colored banner with Amharic watermark) ---------- */
+/* ---------- page hero: short, clean, white ---------- */
+.hero,
+.hero.fire,
+.hero.lilac,
+.hero.mint,
+.hero.gold,
+.hero.ink {
+  background: #fff;
+  color: var(--ink);
+}
+
 .hero {
   position: relative;
   overflow: hidden;
   border-radius: 40px;
-  padding: clamp(28px, 5vw, 64px);
+  padding: clamp(24px, 4vw, 48px);
   margin-bottom: 18px;
-  background: #fff;
 }
 
 .hero h1 {
   position: relative;
-  max-width: 14ch;
-  margin-bottom: 12px;
+  max-width: 18ch;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  margin-bottom: 10px;
 }
 
 .hero-kicker {
   position: relative;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
   font: 700 0.85rem Manrope, sans-serif;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -28,16 +38,24 @@
   font-size: 1.1rem;
 }
 
+/* dim grey Amharic watermark (same as the version you liked) */
 .hero-mark {
   position: absolute;
   right: -1%;
   bottom: -22%;
-  font: 800 clamp(9rem, 24vw, 20rem) / 1 "Noto Sans Ethiopic", Syne;
+  font: 800 clamp(8rem, 20vw, 16rem) / 1 "Noto Sans Ethiopic", Syne;
+  color: var(--ink);
   opacity: 0.14;
   pointer-events: none;
   user-select: none;
 }
 
+/* hide the extra buttons, pills and cards */
+.hero-actions,
+.hero-badges,
+.hero-cards { display: none; }
+
+/* centered variant (Contact) */
 .hero-center { text-align: center; }
 .hero-center h1,
 .hero-center .hero-text { margin-inline: auto; }

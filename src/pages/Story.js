@@ -5,7 +5,23 @@ import PageHero from "../components/ui/PageHero";
 export default function Story() {
   return (
     <div className="page">
-<PageHero color="ink" align="center" mark="ታሪክ" kicker="Our story" title="Baked for the ones who miss home" />
+      <PageHero
+        color="lilac"
+        mark="ታሪክ"
+        kicker="Our story"
+        title="Baked for the ones who miss home"
+        text="A holiday table in America that smells like the one we grew up with."
+        actions={[
+          { label: "See the menu", to: "/menu" },
+          { label: "Contact us", to: "/contact", ghost: true },
+        ]}
+        cards={[
+          ["By hand", "We knead, spice and score each himbasha by hand."],
+          ["Real cardamom", "Honest ingredients and the patience our mothers taught us."],
+          ["Baked in the USA", "For families far from Addis and Asmara."],
+        ]}
+      />
+
       <div className="bento">
         <Box width="w8">
           <p>
