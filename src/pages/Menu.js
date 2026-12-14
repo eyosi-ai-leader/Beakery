@@ -1,8 +1,9 @@
-﻿import { useState } from "react";
-import Box from "components/ui/Box";
-import PageSections from "components/ui/PageSections";
+import { useState } from "react";
+import Box from "../components/ui/Box";
+import PageSections from "../components/ui/PageSections";
 import menu from "data/menu";
 import { useBasket } from "features/basket/BasketContext";
+import PageHero from "../components/ui/PageHero";
 
 const FILTERS = [
   ["all", "All"],
@@ -18,9 +19,8 @@ export default function Menu() {
   const visible = menu.filter((item) => filter === "all" || item.cats.includes(filter));
 
   return (
-    <div className="page">
-      <h1>Today’s table</h1>
-
+    <div className="page"> 
+<PageHero color="gold" mark="ዳቦ" kicker="Fresh today" title="Today’s table" text="Breads, sweets and fasting friendly bakes, made every morning." />
       <div className="chips">
         {FILTERS.map(([value, label]) => (
           <button key={value} aria-pressed={filter === value} onClick={() => setFilter(value)}>

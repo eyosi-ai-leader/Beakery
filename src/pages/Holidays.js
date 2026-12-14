@@ -1,6 +1,7 @@
-﻿import { Link } from "react-router-dom";
-import Box from "components/ui/Box";
-import PageSections from "components/ui/PageSections";
+import { Link } from "react-router-dom";
+import Box from "../components/ui/Box";
+import PageSections from "../components/ui/PageSections";
+import PageHero from "../components/ui/PageHero";
 
 const HOLIDAYS = [
   ["fire", "Genna, January 7", "Difo dabo and himbasha family box.", "$65"],
@@ -12,8 +13,7 @@ const HOLIDAYS = [
 export default function Holidays() {
   return (
     <div className="page">
-      <h1>Every holiday has its bread</h1>
-
+<PageHero color="fire" mark="በዓል" kicker="Holiday boxes" title="Every holiday has its bread" text="Reserve early so your table is ready when the family arrives." />
       <div className="bento">
         {HOLIDAYS.map(([color, title, text, price]) => (
           <Box key={title} width="w6" color={color}>

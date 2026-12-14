@@ -1,12 +1,13 @@
-﻿import { Link } from "react-router-dom";
-import Box from "components/ui/Box";
-import PageSections from "components/ui/PageSections";
+import { Link } from "react-router-dom";
+import Box from "../components/ui/Box";
+import PageSections from "../components/ui/PageSections";
+import PageHero from "../components/ui/PageHero";
 
 export default function Events() {
   return (
     <div className="page">
-      <h1>We bake for your people</h1>
-
+    
+<PageHero color="mint" mark="ሠርግ" kicker="Celebrations" title="We bake for your people" text="Weddings, christenings, birthdays and community gatherings." />
       <div className="bento">
         <Box color="lilac">
           <h3>Weddings and Melse</h3>

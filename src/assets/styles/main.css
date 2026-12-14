@@ -1,4 +1,14 @@
-﻿:root{--ink:#2a0f2e;--bg:#f6f4fb;--fire:#ff6b2c;--lilac:#d9c8ff;--mint:#c6f2d0;--gold:#ffc53d}
+﻿@import "./base.css";
+@import "./layout.css";
+@import "./hero.css";
+@import "./components.css";
+@import "./home.css";
+@import "./sections.css";
+@import "./colors.css";
+
+
+
+:root{--ink:#2a0f2e;--bg:#f6f4fb;--fire:#ff6b2c;--lilac:#d9c8ff;--mint:#c6f2d0;--gold:#ffc53d}
 *{box-sizing:border-box}
 body{font:400 16px/1.6 Manrope,"Noto Sans Ethiopic",sans-serif;background:var(--bg);color:var(--ink)}
 h1,h2,h3{font-family:Syne,"Noto Sans Ethiopic",sans-serif;line-height:1.02;letter-spacing:-.03em}
@@ -44,3 +54,15 @@ td{padding:14px 18px;border-bottom:1px solid var(--lilac)}
 td:last-child{font-weight:700;text-align:right}
 .num{font:800 2.6rem Syne;display:block}
 .cta{margin-top:72px;text-align:center}
+
+
+/* ---------- page hero ---------- */
+.hero{position:relative;overflow:hidden;border-radius:40px;padding:clamp(28px,5vw,64px);margin-bottom:18px;background:#fff}
+.hero h1{position:relative;max-width:14ch;margin-bottom:12px}
+.hero-kicker{position:relative;margin-bottom:10px;font:700 .85rem Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+.hero-text{position:relative;max-width:52ch;font-size:1.1rem}
+.hero-mark{position:absolute;right:-1%;bottom:-22%;font:800 clamp(9rem,24vw,20rem)/1 "Noto Sans Ethiopic",Syne;opacity:.14;pointer-events:none;user-select:none}
+.hero-center{text-align:center}
+.hero-center h1,.hero-center .hero-text{margin-inline:auto}
+.hero-center .hero-mark{right:50%;transform:translateX(50%)}
+

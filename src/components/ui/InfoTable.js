@@ -1,4 +1,4 @@
-﻿export default function InfoTable({ title, items }) {
+export default function InfoTable({ title, items }) {
   return (
     <>
       <h2>{title}</h2>

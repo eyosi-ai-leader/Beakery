@@ -1,4 +1,4 @@
-﻿export default function Faq({ title, items }) {
+export default function Faq({ title, items }) {
   return (
     <>
       <h2>{title}</h2>

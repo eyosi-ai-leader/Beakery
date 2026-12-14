@@ -1,4 +1,4 @@
-﻿import { Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 import Box from "components/ui/Box";
 import PageSections from "components/ui/PageSections";
 import daysUntilGenna from "utils/daysUntilGenna";

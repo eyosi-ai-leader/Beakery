@@ -1,11 +1,11 @@
-﻿import Box from "components/ui/Box";
-import PageSections from "components/ui/PageSections";
+import Box from "../components/ui/Box";
+import PageSections from "../components/ui/PageSections";
+import PageHero from "../components/ui/PageHero";
 
 export default function Story() {
   return (
     <div className="page">
-      <h1>Baked for the ones who miss home</h1>
-
+<PageHero color="ink" align="center" mark="ታሪክ" kicker="Our story" title="Baked for the ones who miss home" />
       <div className="bento">
         <Box width="w8">
           <p>

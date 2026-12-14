@@ -1,4 +1,4 @@
-﻿import { Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 import Box from "components/ui/Box";
 
 export default function CtaBox({ isContact = false }) {

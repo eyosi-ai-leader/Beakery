@@ -1,4 +1,4 @@
-﻿const menu = [
+const menu = [
   { name: "Himbasha", price: 18, cats: "bread", desc: "Cardamom and raisins", color: "gold" },
   { name: "Difo dabo", price: 22, cats: "bread", desc: "Large spiced holiday loaf", color: "fire" },
   { name: "Fasting dabo", price: 14, cats: "bread tsom", desc: "No eggs or dairy", color: "mint" },

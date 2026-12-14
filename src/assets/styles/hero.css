@@ -1,0 +1,44 @@
+/* ---------- page hero (colored banner with Amharic watermark) ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  border-radius: 40px;
+  padding: clamp(28px, 5vw, 64px);
+  margin-bottom: 18px;
+  background: #fff;
+}
+
+.hero h1 {
+  position: relative;
+  max-width: 14ch;
+  margin-bottom: 12px;
+}
+
+.hero-kicker {
+  position: relative;
+  margin-bottom: 10px;
+  font: 700 0.85rem Manrope, sans-serif;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.hero-text {
+  position: relative;
+  max-width: 52ch;
+  font-size: 1.1rem;
+}
+
+.hero-mark {
+  position: absolute;
+  right: -1%;
+  bottom: -22%;
+  font: 800 clamp(9rem, 24vw, 20rem) / 1 "Noto Sans Ethiopic", Syne;
+  opacity: 0.14;
+  pointer-events: none;
+  user-select: none;
+}
+
+.hero-center { text-align: center; }
+.hero-center h1,
+.hero-center .hero-text { margin-inline: auto; }
+.hero-center .hero-mark { right: 50%; transform: translateX(50%); }

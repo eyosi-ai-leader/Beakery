@@ -1,4 +1,4 @@
-﻿export const pageContent = {
+export const pageContent = {
   home: [
     { type: "cards", title: "Loved this week", items: [["Himbasha", "Soft, sweet and scored by hand."], ["Buna tiramisu", "Coffee lovers start here."], ["Dabo kolo", "The jar that empties first."]] },
     { type: "steps", title: "From our oven to your table", items: [["Choose", "Pick breads, sweets or a cake."], ["We bake", "Fresh for your pickup day."], ["Share", "Cut, pour the buna and enjoy."]] },

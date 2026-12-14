@@ -1,4 +1,4 @@
-﻿import { BasketProvider } from "features/basket/BasketContext";
+import { BasketProvider } from "features/basket/BasketContext";
 import BasketButton from "features/basket/BasketButton";
 import Navbar from "components/layout/Navbar";
 import Footer from "components/layout/Footer";
