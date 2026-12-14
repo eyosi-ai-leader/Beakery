@@ -20,6 +20,7 @@ export default function AppRoutes() {
       <Route path="/shipping" element={<Delivery />} />
       <Route path="/contact" element={<Contact />} />
       <Route path="*" element={<Navigate to="/" replace />} />
+      
     </Routes>
   );
 }
